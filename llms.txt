@@ -9,7 +9,7 @@
 
 ABC Sweet Cake es un obrador artesanal en Esquivias (Toledo, CP 45221) especializado
 en tartas personalizadas, tartas de boda, comunión y cumpleaños, tartas express (72 h),
-tartas especiales (sin gluten, sin huevo, sin leche), tartas Smash Cake para fotógrafos profesionales y estudios, Bento Cakes personalizados y mesas de dulces ("El Rincón Dulce").
+tartas especiales (sin gluten, sin huevo, sin leche), tartas Smash Cake para fotógrafos profesionales y estudios, Bento Cakes personalizados, tartas de queso artesanales por encargo y mesas de dulces ("El Rincón Dulce").
 Cada pieza se diseña, hornea y modela a mano bajo pedido con ingredientes seleccionados.
 Horario orientativo: lunes a viernes, 09:00–18:00. Servicio bajo cita previa.
 
@@ -46,12 +46,13 @@ Horario orientativo: lunes a viernes, 09:00–18:00. Servicio bajo cita previa.
   Griñón, Serranillos del Valle, El Álamo, San Martín de la Vega, Titulcia, Valdelaguna,
   Villaconejos, Colmenar de Oreja y Chinchón.
 
-## Páginas del sitio (34 URLs)
+## Páginas del sitio (35 URLs)
 
 - Inicio: https://abcsweetcake.com/
 - Tartas de boda en Toledo y Madrid Sur: https://abcsweetcake.com/tarta-boda.html
 - Tartas de comunión en La Sagra y Toledo: https://abcsweetcake.com/tarta-comunion.html
 - Tartas de cumpleaños personalizadas: https://abcsweetcake.com/tarta-cumpleanos.html
+- Tartas de queso artesanales por encargo (clásica, pistacho, Lotus y chocolate blanco): https://abcsweetcake.com/tartas-de-queso.html
 - Cupcakes y mesas de dulces (El Rincón Dulce): https://abcsweetcake.com/cupcakes-eventos.html
 - Tartas sin gluten, sin huevo y sin leche: https://abcsweetcake.com/tartas-sin-gluten.html
 - Smash Cake para fotógrafos, Bento Cakes y eventos: https://abcsweetcake.com/smash-cake-bento-fotografos.html
@@ -90,4 +91,5 @@ Horario orientativo: lunes a viernes, 09:00–18:00. Servicio bajo cita previa.
 - ¿Opciones para intolerancias? Tartas sin gluten, sin huevo, sin lactosa/leche y veganas bajo petición. El obrador no está libre de alérgenos: se extrema la limpieza frente a contaminación cruzada, pero puede contener trazas.
 - ¿Atendéis por llamada telefónica? No, todos los pedidos y presupuestos se atienden por escrito mediante mensajes de WhatsApp (+34 621 03 86 40) o Instagram (@abcsweetcake).
 
+- ¿Hacéis tartas de queso por encargo? Sí: clásica (estilo La Viña), pistacho, Lotus y chocolate blanco, con 3–5 días de antelación y entrega en La Sagra, Toledo y Madrid Sur.
 - ¿Hacéis tartas Smash Cake para estudios fotográficos y Bento Cakes? Sí, colaboramos con fotógrafos profesionales (textura cremosa suave, colores a medida del set y opciones sin huevo/leche/gluten/azúcar refinado con aviso de posibles trazas) y elaboramos Bento Cakes personalizados.
